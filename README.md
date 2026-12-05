@@ -10,7 +10,7 @@ This uses an undocumented vendor interface; availability may change with OS upda
 
 ## Installation
 
-In Morphe Manager Expert mode, add the upstream source and this repository. You can also use the [one-tap add-source link](https://morphe.software/add-source?github=rikunode/nicoid-re-extra-patches) or the [direct JSON source](https://raw.githubusercontent.com/rikunode/nicoid-re-extra-patches/main/patches-bundle.json).
+In Morphe Manager Expert mode, add the upstream source and the [direct JSON source](https://raw.githubusercontent.com/rikunode/nicoid-re-extra-patches/refs/heads/main/patches-bundle.json). This direct URL was verified in Morphe Manager 2.10.2; if a repository URL previously failed, edit the existing source to use this JSON URL.
 Select the original nicoid 6.49 APK and enable both `nicoid Re` and `nicoid Re - ColorOS comment smoothness`.
 Set comment FPS to 120 in nicoid Re. Use your existing signing configuration for an in-place update.
 
